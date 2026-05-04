@@ -1,0 +1,7 @@
+Cenário,Validação,Acuracia,Precisao,Recall,F1-Score,AUC-ROC
+Nao_Normalizado,Hold-Out 80/20,0.9123,0.9697,0.8889,0.9275,0.9206
+Nao_Normalizado,K-Fold (K=5),0.9384,0.9554,0.9467,0.9507,0.9357
+Nao_Normalizado,LOOCV,0.9297,0.9366,0.9524,0.9444,0.9219
+Normalizado,Hold-Out 80/20,0.9123,0.9697,0.8889,0.9275,0.9206
+Normalizado,K-Fold (K=5),0.9384,0.9554,0.9467,0.9507,0.9357
+Normalizado,LOOCV,0.9297,0.9366,0.9524,0.9444,0.9219
